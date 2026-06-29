@@ -1,0 +1,20 @@
+{
+    "students": [
+        {
+            "student_id": "1",
+            "name": "Martin",
+            "courses": [],
+            "grades": {},
+            "attendance": {},
+            "student_type": "Graduate",
+            "research_topic": "Math"
+        }
+    ],
+    "courses": [
+        {
+            "course_code": "KJ87",
+            "name": "Math",
+            "credits": 100
+        }
+    ]
+}
